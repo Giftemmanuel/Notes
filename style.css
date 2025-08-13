@@ -1,0 +1,96 @@
+body{
+    padding: 0;
+    margin: 0;
+   background-color: #cec0c0;
+     font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+  .title{
+    text-align: center;
+    padding: 50px 0 20px;
+  }  
+
+  .title h1{
+    margin: 0;
+    padding: 0;
+    color: #262626;
+    text-transform: uppercase;
+    font-size: 36px;
+  }
+
+  .container{
+    width: 50%;
+    height: 400px;
+    background-color: #fff;
+    margin: 0 auto;
+    border: 2px solid #fff;
+    box-shadow: 0 15px 40px rgba(0,0,0,5);
+  }
+
+  .container .left{
+    float: left;
+    width: 50%;
+    height: 400px;
+    background: url("https://images.unsplash.com/photo-1580418089636-871abb16468f?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDEwfHx8ZW58MHx8fHx8")  ;
+    background-size: cover;
+    box-sizing: border-box;
+  }
+
+  .container .right{
+    float: right;
+    width: 50%;
+    height: 400px;
+    box-sizing: border-box;
+  }
+
+.formbox{
+    width: 100%;
+    padding: 80px 40px;
+    box-sizing: border-box;
+    height: 400PX;
+    background-color: #fff;
+}
+
+.formbox p{
+    margin: 0;
+    padding: 0;
+    font-weight: bold;
+    color: #4A0000;
+}
+
+.formbox input{
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+.formbox input[type="text"],
+.formbox input[type="password"]{
+    border: none;
+    border-bottom: 2px solid #4A0000;
+    outline: none;
+    height: 40px;
+}
+.formbox input[type="text"]:focus,
+.formbox input[type="password"]:focus {
+    border-bottom: 2px solid #262626;
+}
+
+.formbox input[type="submit"] {
+    border: none;
+    outline: none;
+    height: 40px;
+    width: 260px;
+    color: #fff;
+    background: #262626;
+    cursor: pointer;
+}
+
+.formbox input[type="submit"]:hover{
+    background: #4A0000;
+}
+
+.formbox a{
+    color: #4A0000;
+    font-size: 12px;
+    font-weight: bold;
+}
